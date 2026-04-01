@@ -1,6 +1,6 @@
 [package]
 name = "sigma-compiler"
-version = "0.2.1"
+version = "0.2.2"
 edition = "2021"
 license = "MIT"
 repository = "https://git-crysp.uwaterloo.ca/SigmaProtocol/sigma-compiler"
@@ -9,8 +9,8 @@ description = "Crate for automatically generating code for sigma zero-knowledge 
 [dependencies]
 group = "0.13"
 rand = "0.8.5"
-sigma-compiler-derive = "=0.2.1"
-sigma-proofs = "0.2.1"
+sigma-compiler-derive = "=0.2.2"
+sigma-proofs = "0.3.0"
 subtle = "2.6"
 
 [dev-dependencies]
@@ -26,3 +26,5 @@ dump = [ "sigma-compiler-derive/dump" ]
 [patch.crates-io]
 sigma-compiler-derive = { path = "sigma-compiler-derive" }
 sigma-compiler-core = { path = "sigma-compiler-core" }
+# sigma-proofs = { path = "../sigma-proofs" }
+# spongefish = { path = "../spongefish/spongefish" }
