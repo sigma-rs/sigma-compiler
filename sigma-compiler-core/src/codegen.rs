@@ -573,10 +573,10 @@ impl CodeGen {
                 use super::sigma_compiler;
                 use sigma_compiler::group::Group;
                 use sigma_compiler::group::ff::{Field, PrimeField};
-                use sigma_compiler::group::ff::derive::subtle::ConditionallySelectable;
                 use sigma_compiler::rand::{CryptoRng, RngCore};
                 use sigma_compiler::sigma_proofs;
                 use sigma_compiler::sigma_proofs::errors::Error as SigmaError;
+                use sigma_compiler::subtle::ConditionallySelectable;
                 use sigma_compiler::vecutils::*;
                 use std::ops::Neg;
                 #dump_use
