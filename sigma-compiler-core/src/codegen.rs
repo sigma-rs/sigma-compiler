@@ -569,6 +569,7 @@ impl CodeGen {
         };
         quote! {
             #[allow(non_snake_case)]
+            #[allow(unused_variables)]
             pub mod #proto_name {
                 use super::sigma_compiler;
                 use sigma_compiler::group::Group;
